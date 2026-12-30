@@ -1,0 +1,6 @@
+acquisition_channel,customer_count,actual_churn_rate_%,avg_predicted_churn_%,avg_monthly_rev,avg_predicted_12m_ltv
+Display Ads,724,40.6,38.6,54.01,397.36
+Email,643,3.4,6.0,153.64,1740.72
+Organic,714,6.7,8.1,125.96,1396.18
+Paid Social,1700,54.9,53.3,42.03,230.85
+Search Ads,1219,5.4,6.7,149.41,1668.34

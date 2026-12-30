@@ -1,0 +1,5 @@
+acquisition_channel,total_spend,avg_weekly_spend,attributed_acquisitions,blended_cac,marginal_cac,spend_share_%,acq_share_%,customer_count,actual_churn_rate_%,avg_predicted_churn_%,avg_monthly_rev,avg_predicted_12m_ltv,ltv_to_blended_cac,ltv_to_marginal_cac,net_profit_per_customer,total_gross_12m_revenue,total_net_12m_profit
+Search Ads,1214585.85,11678.71,25786.0,47.1,142.79,30.7,26.0,1219,5.4,6.7,149.41,1668.34,35.42,11.68,1621.24,43019815.24,41805229.39
+Paid Social,1587920.85,15268.47,40899.0,38.83,137.59,40.1,41.2,1700,54.9,53.3,42.03,230.85,5.95,1.68,192.02,9441534.15,7853613.3
+Display Ads,845172.81,8126.66,21448.0,39.41,112.55,21.3,21.6,724,40.6,38.6,54.01,397.36,10.08,3.53,357.95,8522577.28,7677404.47
+Email,315046.38,3029.29,11080.0,28.44,68.83,8.0,11.2,643,3.4,6.0,153.64,1740.72,61.21,25.29,1712.28,19287177.6,18972131.22
